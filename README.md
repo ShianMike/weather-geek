@@ -2,29 +2,25 @@
 
 A collection of Agent Skills for finding, fetching, decoding, and verifying weather data worldwide.
 
-Weather Geek v0.1.0 includes 92 skills covering radar sites and products, weather stations and soundings, satellite imagery, forecasts, and reanalysis. Start with a location, time, and variable to choose a source, read its native data, and check the values, units, and quality flags.
+The collection includes 92 skills covering radar sites and products, weather stations and soundings, satellite imagery, forecasts, and reanalysis. Start with a location, time, and variable to choose a source, read its native data, and check the values, units, and quality flags.
 
-## Install and use a skill
+## Quick start
 
-Choose a workflow from the index and copy its entire folder, including `SKILL.md` and any bundled references. The following commands install the ERA5 skill for project-level discovery in Codex. Run them from the extracted Weather Geek folder.
-
-```powershell
-New-Item -ItemType Directory -Force .agents/skills | Out-Null
-Copy-Item -Recurse skills/era5-reanalysis-data .agents/skills/
-Copy-Item LICENSE .agents/skills/era5-reanalysis-data/LICENSE
-```
+With Node.js 22.20 or later, run this from the project where you use Codex. [Skills CLI](https://github.com/vercel-labs/skills) · [Manual installation](#manual-installation)
 
 ```bash
-mkdir -p .agents/skills
-cp -R skills/era5-reanalysis-data .agents/skills/
-cp LICENSE .agents/skills/era5-reanalysis-data/LICENSE
+npx skills add ShianMike/weather-geek@radar-satellite-comparison --agent codex --project --copy --yes
 ```
 
-Open the project in Codex and try this prompt.
+Try the skill in Codex.
 
-> Use $era5-reanalysis-data to find hourly 2 m air temperature near Norman, Oklahoma, at 18:00 UTC on May 7, 2024. Identify the source and grid cell, and report the value, units, and a check I can reproduce.
+> Use $radar-satellite-comparison to compare KTLX reflectivity and GOES-16 infrared imagery over central Oklahoma around 02:11 UTC on May 7, 2024. Check the scan times and estimate the parallax shift for a 12 km cloud top at 35.60° N, 97.10° W.
 
-For other tools that support Agent Skills, follow their installation instructions and keep the folder name intact. Install any related workflows you want to use. [Agent Skills overview](https://agentskills.io/home) · [Codex skill install paths](https://developers.openai.com/api/reference/cli#use-the-cli-from-a-coding-agent)
+## Oklahoma storm replay
+
+![Central Oklahoma on May 7, 2024. KTLX radar reflectivity on the left and GOES-16 infrared brightness temperature on the right, with matching map scales and an arrow pointing northwest.](assets/oklahoma-storm-replay.png)
+
+The lowest KTLX radar sweep falls within the GOES-16 infrared scan window. At the circled reference point, a cloud top assumed to be 12 km high would appear about **13 km northwest** of its ground position in the satellite image. [Exact source files and replay notes](skills/radar-satellite-comparison/references/storm-replay-case.md) · [Parallax and beam geometry](skills/radar-satellite-comparison/references/parallax-beam-geometry.md)
 
 ## Agent Skills
 
@@ -130,3 +126,21 @@ For other tools that support Agent Skills, follow their installation instruction
 - Follow the contribution guide when updating a skill, catalog entry, or toolkit command. [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
 
 Weather Geek's original documentation and code are available under the MIT License. Weather datasets and third-party resources follow their providers' access and reuse terms. [MIT License](LICENSE)
+
+### Manual installation
+
+Choose a workflow from the index and copy its entire folder, including `SKILL.md` and any bundled references. These commands install ERA5 for project-level discovery in Codex from a local copy of Weather Geek.
+
+```powershell
+New-Item -ItemType Directory -Force .agents/skills | Out-Null
+Copy-Item -Recurse skills/era5-reanalysis-data .agents/skills/
+Copy-Item LICENSE .agents/skills/era5-reanalysis-data/LICENSE
+```
+
+```bash
+mkdir -p .agents/skills
+cp -R skills/era5-reanalysis-data .agents/skills/
+cp LICENSE .agents/skills/era5-reanalysis-data/LICENSE
+```
+
+For other tools that support Agent Skills, follow their installation instructions and keep the folder name intact. Install any related workflows you want to use. [Agent Skills overview](https://agentskills.io/home) · [Codex skill install paths](https://developers.openai.com/api/reference/cli#use-the-cli-from-a-coding-agent)

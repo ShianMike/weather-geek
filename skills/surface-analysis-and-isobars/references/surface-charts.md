@@ -1,0 +1,32 @@
+# Surface analysis charts, coded bulletins, and MSLP grids
+
+| Source & product | Coverage & cadence | Format & key fields | Access & reuse terms |
+| --- | --- | --- | --- |
+| **NOAA WPC Surface Analysis & CODSUS** | North America & adjacent oceans; 3-hourly analysis + 6-hourly progs | Rendered charts (`sfc2.shtml`), archive (`sfc_archive.php`), ASCII coded positions (`codsus`, `coded_srp.txt`), MapServer (`natl_fcst_wx_chart`). | Keyless HTTPS; U.S. public domain. [WPC Surface Analysis](https://www.wpc.ncep.noaa.gov/html/sfc2.shtml) · [WPC Surface Archive](https://www.wpc.ncep.noaa.gov/archives/web_pages/sfc/sfc_archive.php) · [WPC CODSUS](https://www.wpc.ncep.noaa.gov/discussions/codsus) · [WPC Coded SRP](https://www.wpc.ncep.noaa.gov/basicwx/coded_srp.txt) · [WPC Front Codes](https://www.wpc.ncep.noaa.gov/html/fntcodes2.shtml) · [WPC MapServer](https://mapservices.weather.noaa.gov/vector/rest/services/outlooks/natl_fcst_wx_chart/MapServer?f=json) |
+| **NOAA OPC Marine Surface Charts & High Seas Bulletins** | North Atlantic & North Pacific; 6-hourly | Rendered charts & ASCII high-seas bulletins (`north_atlantic.txt` `HSFAT1`, `east_pacific_1.txt` `HSFEP1`, `north_hawaii.txt` `HSFNP`; note `north_pacific.txt` carried a `48 B` stub & legacy `fznt01.kwbc.hsf.at2.txt` returned `404`). | Keyless HTTPS; U.S. public domain. [NOAA Ocean Prediction Center](https://ocean.weather.gov/) · [OPC Atlantic Briefing](https://ocean.weather.gov/shtml/A_brief.php) · [OPC High Seas `HSFAT1`](https://tgftp.nws.noaa.gov/data/forecasts/marine/high_seas/north_atlantic.txt) · [OPC High Seas `HSFEP1`](https://tgftp.nws.noaa.gov/data/forecasts/marine/high_seas/east_pacific_1.txt) |
+| **DWD Open Data Analysis Charts** | Europe & North Atlantic; 6-hourly synoptic times | PNG charts (`_WV12SW.png`, `_WVHASW.png`) in open HTTPS index. | Keyless HTTPS; DWD Open Data terms. [DWD Analysis Charts](https://opendata.dwd.de/weather/charts/analysis/) |
+| **UK Met Office, JMA, & BoM Surface Maps** | North Atlantic/Europe, NW Pacific, & Australia/Southern Ocean | Rendered web charts; note BoM URLs return HTTP 403 to scripted HTTP GET. | Web access; follow Met Office, JMA, and BoM attribution/terms. [UK Met Office Surface Pressure](https://weather.metoffice.gov.uk/maps-and-charts/surface-pressure) · [JMA Weather Map](https://www.jma.go.jp/bosai/weather_map/) · [BoM Charts](https://www.bom.gov.au/australia/charts/) · [BoM Charts Archive](https://www.bom.gov.au/australia/charts/archive/) *(HTTP 403 to scripted GET)* |
+| **Gridded MSLP (`PRMSL`, `msl`, `PMSL`, `psl`)** | Regional to global (`0.1°`–`0.25°`) | GRIB2 (`Pa`) or CF NetCDF4 (`Pa`); divide by `100.0` for `hPa`, contour at `4 hPa` multiples of `1000 hPa`. | [GFS AWS](https://registry.opendata.aws/noaa-gfs-bdp-pds/) · [ECMWF Open Data](https://www.ecmwf.int/en/forecasts/datasets/open-data) · [Copernicus ERA5](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) · [DWD ICON](https://opendata.dwd.de/weather/nwp/v1/m/) · [BoM BARRA2](https://opus.nci.org.au/spaces/NDP/pages/264241166/BOM+BARRA2+ob53) |
+
+## Pressure variable distinction
+
+| Variable | Physical meaning | Use for isobars? |
+| --- | --- | --- |
+| **`PRMSL` / `msl` / `PMSL` / `psl`** | Pressure reduced to mean sea level (`Pa`) | **Yes** — standard input for synoptic isobars (`hPa = Pa / 100`). |
+| **`PRES` / `sp`** | Actual unreduced pressure at model/station elevation (`Pa`) | **No** — tracks terrain elevation rather than synoptic pressure gradients. |
+| **METAR `QNH` / `altim`** | Aviation altimeter setting reduced using standard atmosphere (`hPa` or `inHg`) | **Caution** — small differences from WMO synoptic MSLP occur at high-elevation stations or extreme temperatures. |
+
+## Verified samples (HTTP checks, December 8, 2026)
+
+| Source checked | Exact sample & provenance | Decoded result |
+| --- | --- | --- |
+| **WPC `codsus`** | `1,295` bytes, SHA-256 `1d15a30c47f3b11f701bf0164c47d737fdbe96c4de059e60ba012eaf0e532204` | **Sample decoded:** `VALID 120809Z`; parsed `HIGHS` up to `1041` hPa (`70°N, 40°W`) and `1038` hPa (`40°N, 116°W`), `LOWS` down to `980` hPa (`59°N, 153°W`), and `OCFNT`, `WARM`, `COLD`, `STNRY`, `TROF` polylines. |
+| **WPC `coded_srp.txt`** | `6,336` bytes, SHA-256 `f492b1e0f2c2ea9817a8c319108146010433efc789b8bacba61b13aaa3b330fc` | **Sample decoded:** `SURFACE PROG VALID 202612081800Z` with 7-digit tenths-of-degree frontal coordinates (`COLD`, `WARM`, `OCFNT`, `STNRY`, `TROF`). |
+| **DWD `/weather/charts/analysis/`** | HTTPS index | **Endpoint checked:** Listed `87` chart files including `Z__C_EDZW_LATEST_tka01%2Cana_bwkman_dwdna_O_000000_000000_202612080600_WV12SW.png_LATEST_WV12SW.png`. |
+| **NOAA GFS `0.25°` `PRMSL` Range Subset** | `gfs.20261208/00/atmos/gfs.t00z.pgrb2.0p25.f000` (`Range: bytes=0-869668`, `869,669` bytes, SHA-256 `1484bdbe512b090912f9133f640fec76c736aa2e47878f124d99d783719b06e3`) | **Decoded sample (`cfgrib`):** Variable `prmsl` (`Pa`), shape `(721, 1440)`. Global MSLP range **`935.21` to `1072.33 hPa`**, yielding **35** standard 4 hPa isobars (`936` to `1072 hPa`). Point `(40.0°N, 260.0°E / 100.0°W)` decoded to **`1020.95 hPa`**. Note `.idx` line 561 (`:PRES:surface:`) at byte `391982477` is distinct from `:PRMSL:mean sea level:`. |
+| **BoM `BARRA-R2` `psl` (`ob53`)** | `psl_AUS-11_ERA5_historical_hres_BOM_BARRA-R2_v1_mon_202607-202607.nc` (`842,971` bytes, SHA-256 `65fe5c5320d38f16306000e68b35cbc9d4b4d151ffe9a0cca8960b9ae83adbe7`) | **Decoded sample (`netCDF4`):** CF-1.10 grid `(1, 646, 1082)`, `psl` (`units="Pa"`, `_FillValue=-2147483647`). Nearest Sydney `(-33.88°N, 151.18°E)` decoded to `102566.94 Pa` (**`1025.67 hPa`**). |
+| **BoM Charts** | `https://www.bom.gov.au/australia/charts/` | **Access gap verified:** Returned **HTTP 403** from the tested clients under automated access filtering. |
+
+### Hosted replay
+
+Fetch `gfs.t00z.pgrb2.0p25.f000.idx`, locate `:PRMSL:mean sea level:` byte offsets, issue a single HTTP `Range` request, decode with `cfgrib`, divide by `100.0`, and verify 4 hPa contour levels and sample coordinates. See also [surface analysis and CODSUS Python recipes](surface-analysis-recipes.md). For cyclone deepening rates (**Sanders–Gyakum Bergeron scaling**), spherical `850 hPa` thermal advection, and `2D` Petterssen kinematic frontogenesis (`cos(φ)` metric check), pair with [extratropical cyclones and frontogenesis](../../extratropical-cyclones-and-frontogenesis/SKILL.md).

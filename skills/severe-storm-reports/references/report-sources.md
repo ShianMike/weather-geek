@@ -1,0 +1,29 @@
+# Severe storm report sources and verification notes
+
+| Source & dataset | Region & coverage | Format & schema notes | Cadence, latency, & terms |
+| --- | --- | --- | --- |
+| **NOAA SPC Storm Reports** (`today_*.csv`, `yesterday_filtered_*.csv`, `YYMMDD_rpts_filtered.csv`) | CONUS (1200–1200 UTC convective day) | CSV; combined `YYMMDD_rpts_filtered.csv` contains three sections (`Time,F_Scale,...`, `Time,Speed,...`, `Time,Size,...`). `Size` is hail diameter in `1/100 in` (`175` = `1.75 in`). | Real time + historical archive; U.S. public domain (attribute NOAA SPC). [SPC Storm Reports](https://www.spc.noaa.gov/climo/reports/) |
+| **NWS Local Storm Reports (LSR) via NWS API** | United States & territories | JSON-LD / text bulletins via `/products/types/LSR`; lists issuing WFO (`issuingOffice`), `issuanceTime`, and `productText` with `SOURCE` (e.g., Trained Spotter, Mesonet, Law Enforcement). | Real time (recent rolling buffer); U.S. public domain (`User-Agent` header required). [NWS API Docs](https://www.weather.gov/documentation/services-web-api) · [NWS LSR product list](https://api.weather.gov/products/types/LSR) |
+| **Iowa Environmental Mesonet (IEM) LSR GeoJSON** | United States | GeoJSON `FeatureCollection` (`lsr.php?hours=24` or custom window) with `valid` (UTC), `wfo`, `type`, `typetext`, `magf`, `unit`, `qualifier` (`M`/`E`), `source`, `remark`. | Near real time + historical GIS archive via IEM; public domain NWS inputs / open ISU distribution. [IEM LSR GeoJSON](https://mesonet.agron.iastate.edu/geojson/lsr.php?hours=24) |
+| **NOAA NCEI Storm Events Database** & **SWDI** | United States (1950–present; all event types since 1996) | Annual `.csv.gz` archives (`Details`, `Fatalities`, `Locations`); timestamps in `CZ_TIMEZONE` (local standard time); includes `EVENT_ID`, `TOR_F_SCALE`, `TOR_LENGTH`, `TOR_WIDTH`, `BEGIN_LAT/LON`. | Monthly updates (~60–120 day lag); U.S. public domain. [NCEI Storm Events](https://www.ncei.noaa.gov/stormevents/) · [Storm Events CSV directory](https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/) · [NCEI SWDI](https://www.ncei.noaa.gov/products/severe-weather-data-inventory) |
+| **ESSL European Severe Weather Database (ESWD)** | Europe & adjacent basins | Web & partner API/CSV exports with quality-control levels (`QC0` as received, `QC0+` plausibility checked, `QC1` confirmed, `QC2` fully verified). | Near real time + archive; ESSL terms (commercial/bulk exports require agreement). [ESWD Portal](https://www.eswd.eu/) |
+| **Northern Tornadoes Project (NTP)** & **BoM Severe Storms Archive** | Canada (NTP 1980–present / intensive 2017+) & Australia (BoM) | Canada: ArcGIS Feature Services / CSV; Australia: web query portal (automated clients hit HTTP 403 WAF). | Post-event / seasonal (NTP) or historical (BoM). [Canada NTP](https://www.uwo.ca/ntp/) · [NTP Open Data](https://ntpopendata-westernu.opendata.arcgis.com/) · [BoM Severe Storms Archive](https://www.bom.gov.au/australia/stormarchive/) *(HTTP 403 to scripted GET)* |
+
+## Key schema rules
+
+1. **Convective day vs calendar UTC day (SPC):** For `240521_rpts_filtered.csv`, `Time=1744` falls at `2024-05-21T17:44:00Z`, whereas `Time=0130` in that same file falls at `2024-05-22T01:30:00Z` because the convective day runs `12:00 UTC` on May 21 through `11:59 UTC` on May 22.
+2. **Preliminary vs finalized mismatch:** Filtered SPC reports can still drop or revise tornado counts once WFO surveys conclude. Always cross-check `NCEI Storm Events` (`Details` + `Locations`) or [NWS DAT](../../tornado-tracks-and-surveys/SKILL.md) for final event totals.
+
+## Verified samples (HTTP checks, December 8, 2026)
+
+| Source checked | Exact sample & provenance | Decoded observations & schema check |
+| --- | --- | --- |
+| **SPC `240521_rpts_filtered.csv`** | `48,579` bytes, SHA-256 `1bdbff76a5be7fdfb22a420c019557b5733342f69c3c03b28af44781389b47ae` | **Sample decoded:** 3 CSV sections parsed: **44** tornado rows (`Time,F_Scale,...`), **305** wind rows (`Time,Speed,...`), **74** hail rows (`Time,Size,...`). First tornado row: `1744,UNK,2 E Ithaca,Saunders,NE,41.16,-96.51,... (OAX)`. |
+| **SPC `yesterday_filtered_torn.csv`** | `52` bytes, SHA-256 `8a77826acbbde91de2c791a583e2ddcca48d13cdb012d57f232f1ea166e4621d` | **Sample decoded:** Header-only (`0` tornado rows), confirming zero filtered U.S. tornado reports for the prior convective day. |
+| **IEM LSR GeoJSON (`hours=24`)** | [lsr.php?hours=24](https://mesonet.agron.iastate.edu/geojson/lsr.php?hours=24) | **Sample decoded:** `FeatureCollection` with **742** `Point` features; sample feature `202612071906-KABQ-NWUS55-LSRABQ` (`typetext="SNOW"`, `magf=1.0`, `unit="Inch"`, `qualifier="M"`, `source="CoCoRaHS"`, `valid="2026-12-07T15:00:00Z"`). |
+| **NCEI Storm Events (`d2024`)** | `StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz` (`15,978,220` bytes, SHA-256 `c8cd847ae2e0feaf6966b531e2d221cc0649f76393953ca3ba2d1443ff7a1cfb`) | **Sample decoded:** Listed **327** `.csv.gz` files (`1950`–`2026`); decompressed **69,802** 2024 event rows; verified tornado row `EVENT_ID=1216653` (`STATE="IOWA"`, `BEGIN_DATE_TIME="05-NOV-24 11:01:00"`, `CZ_TIMEZONE="CST-6"`, `TOR_F_SCALE="EF0"`, `TOR_LENGTH="0.32"`, `TOR_WIDTH="50"`, `(40.803, -92.3482)` to `(40.8062, -92.3437)`). |
+| **BoM Severe Storms Archive** | [stormarchive](https://www.bom.gov.au/australia/stormarchive/) | **Access gap verified:** Returned **HTTP 403** from the tested clients under automated access filtering. |
+
+### Hosted replay
+
+Run the SPC CSV split check, IEM GeoJSON query, and `gzip` streaming `csv.DictReader` against `StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz` using a descriptive `User-Agent` header. For standalone Python SPC section splitting, `CZ_TIMEZONE` UTC conversion, and cross-tier deduplication recipes, see [storm report recipes](storm-report-recipes.md).

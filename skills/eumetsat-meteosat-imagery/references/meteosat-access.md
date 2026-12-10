@@ -1,0 +1,31 @@
+# Meteosat access and collection notes
+
+| Collection ID | Platform & sensor | Coverage, resolution, and cadence | Format & access notes |
+| --- | --- | --- | --- |
+| `EO:EUM:DAT:0662` | MTG-I FCI Level 1c FDHSI (0°) | Full disc (`[-79, 79]` to `[79, -79]`); 16 bands (`0.4–13.3 µm`) at 1 km VIS/NIR, 2 km IR; 10-min cycle | ~40 body NetCDF4 chunks plus trailer per slot; retrieve via EUMETSAT Data Store / EUMDAC or subset via Data Tailor. [MTG FCI Level 1c guide](https://user.eumetsat.int/resources/user-guides/mtg-fci-level-1c-data-guide) · [FCI collection README](https://github.com/eumetsat/firecube-mtg-fci-l1c/blob/main/README.md) |
+| `EO:EUM:DAT:0665` | MTG-I FCI Level 1c HRFI (0°) | Full disc (`[-79, 79]` to `[79, -79]`); 0.5 km `VIS 0.6`, `NIR 2.2` and 1 km `IR 3.8`, `IR 10.5 µm`; 10-min cycle | Chunked NetCDF4 via Data Store / EUMDAC; higher resolution for convection and fire monitoring (replaces deprecated catalog reference `0990`). [EUMETSAT `0665` browse metadata](https://api.eumetsat.int/data/browse/1.0.0/collections/EO%3AEUM%3ADAT%3A0665?format=html) · [MTG FCI Level 1c guide](https://user.eumetsat.int/resources/user-guides/mtg-fci-level-1c-data-guide) |
+| `EO:EUM:DAT:0691` | MTG-I LI Level 2 Lightning Flashes (0°) | Europe, Africa, and adjacent oceans (0° disc); optical flash detections (330 ms / 16.5 km) | NetCDF4 via Data Store / EUMDAC; `NoConditions`; preserve flash detection time window and quality flags. [MTG LI Level 2 guide](https://user.eumetsat.int/resources/user-guides/mtg-li-level-2-data-guide) |
+| `EO:EUM:DAT:MSG:HRSEVIRI` | MSG SEVIRI Level 1.5 (0°) | 0° Africa/Europe (`[-79, 81]` to `[79, -81]`); 12 bands (1 km HRV, 3 km standard); 15-min cycle | Native, HRIT, or NetCDF via Data Store / EUMDAC; primary historical 0° series (`2004-01-19/`). [EUMETSAT Data Store FAQ](https://user.eumetsat.int/resources/user-guides/frequently-asked-questions-for-data-store) |
+| `EO:EUM:DAT:MSG:HRSEVIRI-IODC` | MSG SEVIRI Level 1.5 (Indian Ocean) | Indian Ocean (`[-22, 67.5]` to `[113, -67.5]`); 12 bands (1 km HRV, 3 km standard); 15-min cycle | Native, HRIT, or NetCDF via Data Store / EUMDAC (`2017-02-01/`); dedicated Indian Ocean coverage. [EUMETSAT IODC catalogue](https://user.eumetsat.int/catalogue/EO%3AEUM%3ADAT%3AMSG%3AHRSEVIRI-IODC) |
+
+## Authentication and reuse terms
+
+- **Access**: Search and download through [EUMETSAT Data Store](https://data.eumetsat.int/) using the [EUMDAC client](https://user.eumetsat.int/resources/user-guides/eumetsat-data-access-client-eumdac-guide) and a free EUMETSAT Earth Observation Portal account. Keep API consumer keys and bearer tokens out of logs, notebooks, and fixtures.
+- **Reuse terms**: Follow the EUMETSAT Data Policy classification attached to each Data Store collection (attribution to EUMETSAT is required; check specific commercial or redistribution conditions for the collection).
+
+## Worked planning walkthrough
+
+For **"Retrieve nighttime infrared brightness temperature over Central Europe or West Africa at 00:00 UTC"**:
+
+1. Convert the requested local time to UTC and check platform availability for the date (`EO:EUM:DAT:0662` / `EO:EUM:DAT:0665` for operational MTG FCI 0°, `EO:EUM:DAT:MSG:HRSEVIRI` for earlier MSG 0° dates, or `EO:EUM:DAT:MSG:HRSEVIRI-IODC` for Indian Ocean longitudes).
+2. Query EUMDAC for the 10-minute FCI sensing slot matching `00:00 UTC`. Inspect product sensing start/end timestamps rather than assuming the nominal slot time covers every row.
+3. Select only the FCI Level 1c NetCDF4 chunks covering the target latitude band (chunks are ordered south-to-north) plus the trailer/metadata chunk if required by the reader.
+4. Load the thermal infrared window channel (such as `ir_105`) with a reader configured for brightness temperature in kelvin (`K`), verify the native geostationary fixed-grid location of the target coordinates, confirm a valid quality flag, and verify that an off-disc corner coordinate (such as `[0, 0]`) remains masked rather than returning a synthetic value.
+
+## Verification status and pending check
+
+- **Verified (December 9, 2026)**: **Endpoint checked** — Public browse JSON (`https://api.eumetsat.int/data/browse/1.0.0/collections/<ID>?format=json`) and OpenSearch (`https://api.eumetsat.int/data/search-products/1.0.0/os?format=json&pi=<ID>&count=2`) returned `HTTP 200` for `EO:EUM:DAT:0665` (`HRFI`, `VIS 0.6`/`NIR 2.2`/`IR 3.8`/`IR 10.5 µm`, `[-79, 79]`–`[79, -79]`, latest `W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+FCI-1C-RRAD-HRFI-FD--x-x---x_C_EUMT_20261209140225_IDPFI_OPE_20261209140003_20261209140923_N__O_0085_0000` covering `14:00:03–14:09:23Z`), `EO:EUM:DAT:0662` (`FDHSI`, `14:00:03–14:09:23Z`), `EO:EUM:DAT:0691` (`LI-2-LFL`, `14:00:03–14:10:03Z`), `EO:EUM:DAT:MSG:HRSEVIRI` (`[-79, 81]`–`[79, -81]`, `14:00:09–14:12:42Z`), and `EO:EUM:DAT:MSG:HRSEVIRI-IODC` (`[-22, 67.5]`–`[113, -67.5]`, `MSG2-SEVI-MSG15-0100-NA-20261209141239.014000000Z-NA` `14:00:09–14:12:39Z`). Operational Data Store product downloads for `0662`, `0665`, `0691`, and `HRSEVIRI-IODC` remain **blocked pending registered EUMETSAT credentials** (`EUMDAC_USER`/`EUMDAC_PW`; legacy `TD-505 FDHSI_example.zip` remains **Decoded** for format/calibration verification).
+- **Decoded public compatibility sample on December 8, 2026.** Satpy read TD-505 FDHSI member `_0072_0020.nc` from `FDHSI_example.zip`. The `ir_105` pixel at row 70, column 161 decoded to 234.18170166 K and off-disc pixel `[0, 0]` remained masked. [EUMETSAT training dataset](https://classroom.eumetsat.int/course/view.php?id=478)
+- **Operational `EO:EUM:DAT:0662` access.** The public OpenSearch query returned the cycle beginning at 12:10:07 UTC (Dec 8) and listed body chunk `_0074_0020.nc`. The legacy v1 download endpoint returned HTTP 404 to anonymous requests. EUMDAC 4.0.0 reported missing EUMETSAT authorization. [Exact public query](https://api.eumetsat.int/data/search-products/1.0.0/os?format=json&pi=EO%3AEUM%3ADAT%3A0662&dtstart=2026-12-08T12%3A00%3A00Z&dtend=2026-12-08T12%3A20%3A00Z&count=2) · [EUMDAC 4.0.0 authentication](https://gitlab.eumetsat.int/eumetlab/data-services/eumdac/-/releases/4.0.0)
+
+See also: [Meteosat Python decode and metadata recipes](meteosat-recipes.md).

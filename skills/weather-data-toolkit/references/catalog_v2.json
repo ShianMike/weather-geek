@@ -1,0 +1,980 @@
+{
+  "source_checked_on": "2026-12-10",
+  "sites": [
+    {
+      "countries": [
+        "DK"
+      ],
+      "operator": "Danish Meteorological Institute",
+      "site_id": "DKSTE",
+      "wmo_id": "6177",
+      "name": "Stevns",
+      "location": "Stevns, Denmark",
+      "latitude": 55.3262,
+      "longitude": 12.4493,
+      "antenna_elevation_m": 53,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-06180",
+      "aliases": [
+        "dkste"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "DK"
+      ],
+      "operator": "Danish Meteorological Institute",
+      "site_id": "DKROM",
+      "wmo_id": "6096",
+      "name": "Rømø",
+      "location": "Rømø, Denmark",
+      "latitude": 55.1731,
+      "longitude": 8.552,
+      "antenna_elevation_m": 15,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-21010-0-513",
+      "aliases": [
+        "Romo",
+        "dkrom"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "DK"
+      ],
+      "operator": "Danish Meteorological Institute",
+      "site_id": "DKBOR",
+      "wmo_id": "6194",
+      "name": "Bornholm",
+      "location": "Bornholm, Denmark",
+      "latitude": 55.1127,
+      "longitude": 14.8875,
+      "antenna_elevation_m": 171,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-21010-0-514",
+      "aliases": [
+        "dkbor"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "NL"
+      ],
+      "operator": "KNMI",
+      "site_id": "NLDHL",
+      "wmo_id": "6234",
+      "name": "Den Helder",
+      "location": "Den Helder, Netherlands",
+      "latitude": 52.9528,
+      "longitude": 4.7906,
+      "antenna_elevation_m": 55,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-06234",
+      "aliases": [
+        "nldhl"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "NL"
+      ],
+      "operator": "KNMI",
+      "site_id": "NLHRW",
+      "wmo_id": null,
+      "name": "Herwijnen",
+      "location": "Herwijnen, Netherlands",
+      "latitude": 51.8371,
+      "longitude": 5.138,
+      "antenna_elevation_m": 25,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-06356",
+      "aliases": [
+        "nlhrw"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "GB"
+      ],
+      "operator": "Met Office",
+      "site_id": "UKCHE",
+      "wmo_id": "3675",
+      "name": "Chenies",
+      "location": "Chenies, Buckinghamshire, United Kingdom",
+      "latitude": 51.6895,
+      "longitude": -0.5302,
+      "antenna_elevation_m": 153,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-03675",
+      "aliases": [
+        "ukche"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "GB"
+      ],
+      "operator": "Met Office",
+      "site_id": "UKCLE",
+      "wmo_id": "3523",
+      "name": "Clee Hill",
+      "location": "Clee Hill, Shropshire, United Kingdom",
+      "latitude": 52.3986,
+      "longitude": -2.5954,
+      "antenna_elevation_m": 529,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-03523",
+      "aliases": [
+        "ukcle"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "GB"
+      ],
+      "operator": "Met Office",
+      "site_id": "UKHAM",
+      "wmo_id": "3331",
+      "name": "Hameldon Hill",
+      "location": "Hameldon Hill, Lancashire, United Kingdom",
+      "latitude": 53.7548,
+      "longitude": -2.2892,
+      "antenna_elevation_m": 402,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-03331",
+      "aliases": [
+        "ukham"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FR"
+      ],
+      "operator": "Météo-France",
+      "site_id": "FRTRA",
+      "wmo_id": "7145",
+      "name": "Trappes",
+      "location": "Trappes, Yvelines, France",
+      "latitude": 48.7746,
+      "longitude": 2.0083,
+      "antenna_elevation_m": 190.2,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-07145",
+      "aliases": [
+        "frtra"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FR"
+      ],
+      "operator": "Météo-France",
+      "site_id": "FRABB",
+      "wmo_id": "7005",
+      "name": "Abbeville",
+      "location": "Abbeville, Somme, France",
+      "latitude": 50.136,
+      "longitude": 1.8347,
+      "antenna_elevation_m": 83.6,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-07005",
+      "aliases": [
+        "frabb"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FR"
+      ],
+      "operator": "Météo-France",
+      "site_id": "FRBOR",
+      "wmo_id": "7510",
+      "name": "Bordeaux",
+      "location": "Bordeaux, Gironde, France",
+      "latitude": 44.8315,
+      "longitude": -0.6919,
+      "antenna_elevation_m": 70,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20010-0-07510",
+      "aliases": [
+        "frbor"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "ES"
+      ],
+      "operator": "AEMET",
+      "site_id": "ESTJV",
+      "wmo_id": "8228",
+      "name": "Madrid (Torrejón de Velasco)",
+      "location": "Torrejón de Velasco, Madrid, Spain",
+      "latitude": 40.1759,
+      "longitude": -3.7136,
+      "antenna_elevation_m": 717,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "estjv",
+        "Torrejon de Velasco"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "ES"
+      ],
+      "operator": "AEMET",
+      "site_id": "ESCLL",
+      "wmo_id": "8289",
+      "name": "Valencia (Cullera)",
+      "location": "Cullera, Valencia, Spain",
+      "latitude": 39.1763,
+      "longitude": -0.25102,
+      "antenna_elevation_m": 241,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "escll",
+        "Cullera"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "ES"
+      ],
+      "operator": "AEMET",
+      "site_id": "ESGLD",
+      "wmo_id": "8179",
+      "name": "Barcelona (Gelida)",
+      "location": "Gelida, Barcelona, Spain",
+      "latitude": 41.4082,
+      "longitude": 1.8849,
+      "antenna_elevation_m": 662,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "esgld",
+        "Gelida"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "HU"
+      ],
+      "operator": "HungaroMet",
+      "site_id": "HUBUD",
+      "wmo_id": "12843",
+      "name": "Budapest",
+      "location": "Budapest, Hungary",
+      "latitude": 47.4294,
+      "longitude": 19.1817,
+      "antenna_elevation_m": 161,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-348-2-44561",
+      "aliases": [
+        "hubud"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "HU"
+      ],
+      "operator": "HungaroMet",
+      "site_id": "HUNAP",
+      "wmo_id": "12892",
+      "name": "Napkor",
+      "location": "Napkor, Hungary",
+      "latitude": 47.9622,
+      "longitude": 21.8867,
+      "antenna_elevation_m": 153,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-348-2-63414",
+      "aliases": [
+        "hunap"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "HU"
+      ],
+      "operator": "HungaroMet",
+      "site_id": "HUPOG",
+      "wmo_id": "12921",
+      "name": "Pogányvár",
+      "location": "Pogányvár, Hungary",
+      "latitude": 46.6604,
+      "longitude": 17.0624,
+      "antenna_elevation_m": 311,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-348-2-27107",
+      "aliases": [
+        "Poganyvar",
+        "hupog"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "AT"
+      ],
+      "operator": "Austro Control",
+      "site_id": "ATRAU",
+      "wmo_id": "11038",
+      "name": "Rauchenwarth",
+      "location": "Rauchenwarth bei Schwechat, Austria",
+      "latitude": 48.073889,
+      "longitude": 16.536111,
+      "antenna_elevation_m": 205,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-11038",
+      "aliases": [
+        "Schwechat",
+        "atrau"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "AT"
+      ],
+      "operator": "Austro Control",
+      "site_id": "ATFEL",
+      "wmo_id": "11052",
+      "name": "Feldkirchen",
+      "location": "Feldkirchen, Upper Austria, Austria",
+      "latitude": 48.065556,
+      "longitude": 13.0625,
+      "antenna_elevation_m": 550,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-11052",
+      "aliases": [
+        "Salzburg radar",
+        "atfel"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "AT"
+      ],
+      "operator": "Austro Control",
+      "site_id": "ATPAT",
+      "wmo_id": "11126",
+      "name": "Patscherkofel",
+      "location": "Patscherkofel, Tyrol, Austria",
+      "latitude": 47.208889,
+      "longitude": 11.462222,
+      "antenna_elevation_m": 2251,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-11126",
+      "aliases": [
+        "Innsbruck radar",
+        "atpat"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "IT"
+      ],
+      "operator": "Italian Department of Civil Protection (DPC) / Regional ARPA",
+      "site_id": "ITBRI",
+      "wmo_id": null,
+      "name": "Bric della Croce",
+      "location": "Turin, Piedmont, Italy",
+      "latitude": 45.033889,
+      "longitude": 7.733056,
+      "antenna_elevation_m": 710,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Bric della Croce",
+        "itbri"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "IT"
+      ],
+      "operator": "Italian Department of Civil Protection (DPC) / Regional ARPA",
+      "site_id": "ITMAC",
+      "wmo_id": null,
+      "name": "Monte Macaion",
+      "location": "Bolzano, Trentino-Alto Adige, Italy",
+      "latitude": 46.493333,
+      "longitude": 11.209167,
+      "antenna_elevation_m": 1866,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Macaion",
+        "itmac"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "IT"
+      ],
+      "operator": "Italian Department of Civil Protection (DPC) / Regional ARPA",
+      "site_id": "ITMID",
+      "wmo_id": null,
+      "name": "Monte Midia",
+      "location": "L'Aquila, Abruzzo, Italy",
+      "latitude": 42.057778,
+      "longitude": 13.177222,
+      "antenna_elevation_m": 1710,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "itmid"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "KR"
+      ],
+      "operator": "Korea Meteorological Administration",
+      "site_id": "KWK",
+      "wmo_id": "47116",
+      "name": "Gwanaksan",
+      "location": "Mount Gwanak, Seoul / Gwacheon, South Korea",
+      "latitude": 37.44526,
+      "longitude": 126.96402,
+      "antenna_elevation_m": 624.82,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-47116",
+      "aliases": [
+        "Seoul radar",
+        "Gwanak"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "KR"
+      ],
+      "operator": "Korea Meteorological Administration",
+      "site_id": "PSN",
+      "wmo_id": "47160",
+      "name": "Gudeoksan",
+      "location": "Mount Gudeok, Busan, South Korea",
+      "latitude": 35.11881,
+      "longitude": 128.99996,
+      "antenna_elevation_m": 547.64,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-47160",
+      "aliases": [
+        "Busan radar",
+        "GDK"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "KR"
+      ],
+      "operator": "Korea Meteorological Administration",
+      "site_id": "GSN",
+      "wmo_id": "47185",
+      "name": "Gosan",
+      "location": "Gosan-ri, Jeju Island, South Korea",
+      "latitude": 33.29382,
+      "longitude": 126.16283,
+      "antenna_elevation_m": 71.39,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-47185",
+      "aliases": [
+        "Jeju Gosan"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "TW"
+      ],
+      "operator": "Central Weather Administration",
+      "site_id": "RCWF",
+      "wmo_id": null,
+      "name": "Wufenshan",
+      "location": "Wufenshan, New Taipei City, Taiwan",
+      "latitude": 25.07,
+      "longitude": 121.77,
+      "antenna_elevation_m": 766,
+      "vertical_reference": "meters above mean sea level (CWA radar site metadata)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Wufenshan radar"
+      ],
+      "source_url": "https://www.cwa.gov.tw/V8/E/W/OBS_Radar.html"
+    },
+    {
+      "countries": [
+        "TW"
+      ],
+      "operator": "Central Weather Administration",
+      "site_id": "RCHL",
+      "wmo_id": null,
+      "name": "Hualien",
+      "location": "Hualien, Hualien County, Taiwan",
+      "latitude": 23.989,
+      "longitude": 121.619,
+      "antenna_elevation_m": 63,
+      "vertical_reference": "meters above mean sea level (CWA radar site metadata)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Hualien radar"
+      ],
+      "source_url": "https://www.cwa.gov.tw/V8/E/W/OBS_Radar.html"
+    },
+    {
+      "countries": [
+        "IN"
+      ],
+      "operator": "India Meteorological Department",
+      "site_id": "IMD_DEL",
+      "wmo_id": "42181",
+      "name": "New Delhi (Palam)",
+      "location": "Palam, New Delhi, India",
+      "latitude": 28.55631,
+      "longitude": 77.094,
+      "antenna_elevation_m": 225,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-42181",
+      "aliases": [
+        "Delhi DWR",
+        "VIDP"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "IN"
+      ],
+      "operator": "India Meteorological Department",
+      "site_id": "IMD_BOM",
+      "wmo_id": "43057",
+      "name": "Mumbai (Colaba)",
+      "location": "Colaba, Mumbai, Maharashtra, India",
+      "latitude": 18.9,
+      "longitude": 72.816667,
+      "antenna_elevation_m": 9.8,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-43057",
+      "aliases": [
+        "Mumbai DWR",
+        "Bombay Colaba"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "IN"
+      ],
+      "operator": "India Meteorological Department",
+      "site_id": "IMD_MAA",
+      "wmo_id": "43279",
+      "name": "Chennai (Minambakkam)",
+      "location": "Minambakkam, Chennai, Tamil Nadu, India",
+      "latitude": 13.0,
+      "longitude": 80.183333,
+      "antenna_elevation_m": 13.7,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-20000-0-43279",
+      "aliases": [
+        "Chennai DWR",
+        "VOMM"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "BR"
+      ],
+      "operator": "DECEA REDEMET / CEMADEN",
+      "site_id": "BRSRO",
+      "wmo_id": null,
+      "name": "São Roque",
+      "location": "São Roque, São Paulo, Brazil",
+      "latitude": -23.601944,
+      "longitude": -47.094167,
+      "antenna_elevation_m": 1147,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Sao Roque",
+        "DTCEA-SRO"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "BR"
+      ],
+      "operator": "DECEA REDEMET / CEMADEN",
+      "site_id": "BRFOR",
+      "wmo_id": null,
+      "name": "Fortaleza",
+      "location": "Fortaleza, Ceará, Brazil",
+      "latitude": -3.794167,
+      "longitude": -38.5575,
+      "antenna_elevation_m": 28,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Fortaleza radar"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "BR"
+      ],
+      "operator": "DECEA REDEMET / CEMADEN",
+      "site_id": "BRBEL",
+      "wmo_id": null,
+      "name": "Belém",
+      "location": "Belém, Pará, Brazil",
+      "latitude": -1.414444,
+      "longitude": -48.462222,
+      "antenna_elevation_m": 13,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Belem radar"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "AR"
+      ],
+      "operator": "SMN SINARAME / INTA",
+      "site_id": "RMA2",
+      "wmo_id": null,
+      "name": "Ezeiza (RMA2)",
+      "location": "Ezeiza, Buenos Aires, Argentina",
+      "latitude": -34.800833,
+      "longitude": -58.515278,
+      "antenna_elevation_m": 12,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "RMA2 Ezeiza"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "AR"
+      ],
+      "operator": "SMN SINARAME / INTA",
+      "site_id": "ARPAR",
+      "wmo_id": null,
+      "name": "Paraná",
+      "location": "Paraná, Entre Ríos, Argentina",
+      "latitude": -31.848333,
+      "longitude": -60.537222,
+      "antenna_elevation_m": 92,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Parana",
+        "INTA Parana"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "MX"
+      ],
+      "operator": "CONAGUA SMN",
+      "site_id": "MXCAT",
+      "wmo_id": null,
+      "name": "Cerro de la Catedral",
+      "location": "Cerro de la Catedral, Estado de México, Mexico",
+      "latitude": 19.55,
+      "longitude": -99.516667,
+      "antenna_elevation_m": 3770,
+      "vertical_reference": "meters above mean sea level (CONAGUA SMN / WMO OSCAR metadata)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Cerro Catedral"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "MX"
+      ],
+      "operator": "CONAGUA SMN",
+      "site_id": "MXGUA",
+      "wmo_id": null,
+      "name": "Guasave",
+      "location": "Guasave, Sinaloa, Mexico",
+      "latitude": 25.566667,
+      "longitude": -108.466667,
+      "antenna_elevation_m": 49,
+      "vertical_reference": "meters above mean sea level (CONAGUA SMN / WMO OSCAR metadata)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Guasave radar"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "NZ"
+      ],
+      "operator": "MetService New Zealand",
+      "site_id": "NZOHI",
+      "wmo_id": "93431",
+      "name": "Wellington (Outlook Hill)",
+      "location": "Outlook Hill, Wellington, New Zealand",
+      "latitude": -41.311389,
+      "longitude": 174.646111,
+      "antenna_elevation_m": 548,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-554-0-93431",
+      "aliases": [
+        "Outlook Hill",
+        "Wellington radar"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    },
+    {
+      "countries": [
+        "NZ"
+      ],
+      "operator": "MetService New Zealand",
+      "site_id": "NZINV",
+      "wmo_id": "93847",
+      "name": "Invercargill",
+      "location": "Invercargill, Southland, New Zealand",
+      "latitude": -46.417778,
+      "longitude": 168.330556,
+      "antenna_elevation_m": 10,
+      "vertical_reference": "meters above mean sea level (WMO OSCAR/Surface station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "wigos_id": "0-554-0-93847",
+      "aliases": [
+        "Invercargill radar"
+      ],
+      "source_url": "https://oscar.wmo.int/surface/"
+    }
+  ],
+  "products": [
+    {
+      "countries": [],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "AIGEFS",
+      "name": "AI Global Ensemble Forecast System grids",
+      "representation": "ensemble_grids",
+      "access": "object_archive",
+      "source_url": "https://www.nco.ncep.noaa.gov/pmb/products/aigefs/",
+      "notes": "31-member AI ensemble (mem000-mem030) on 0.25-degree global grids from SCN 25-89; archived on NOMADS and s3://noaa-nws-graphcastgfs-pds/EAGLE_ensemble/. Resolve .grib2.idx byte ranges with grib-idx."
+    },
+    {
+      "countries": [],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "HGEFS",
+      "name": "Hybrid Global Ensemble Forecast System statistics",
+      "representation": "ensemble_grids",
+      "access": "https_api",
+      "source_url": "https://www.nco.ncep.noaa.gov/pmb/products/hgefs/",
+      "notes": "62-member hybrid AIGEFS + GEFSv12 ensstat mean and spread grids on NOMADS (~48-hour rolling retention, out to f240). Resolve .grib2.idx byte ranges with grib-idx."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "sounding",
+      "operator": "NOAA NHC / USAF 53rd WRS",
+      "product_id": "NHC Aircraft Reconnaissance",
+      "name": "Hurricane Hunter HDOB, VDM, RECCO, and TEMP DROP bulletins",
+      "representation": "observations",
+      "access": "file_archive",
+      "source_url": "https://www.nhc.noaa.gov/recon.php",
+      "notes": "In-situ tropical cyclone aircraft and dropsonde bulletins (URNT15 HDOB, URNT12 VDM, URNT11 RECCO, UZNT13 TEMP DROP). Decode saved bulletins with recon-parse."
+    },
+    {
+      "countries": [
+        "KR"
+      ],
+      "kind": "satellite",
+      "operator": "Korea Meteorological Administration",
+      "product_id": "GK-2A AMI",
+      "name": "GEO-KOMPSAT-2A Advanced Meteorological Imager",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-gk2a-pds/",
+      "notes": "Geostationary imagery at 128.2 degrees E covering East Asia and the Western Pacific across 16 spectral channels; check coverage and viewing angle with geo-vza."
+    },
+    {
+      "countries": [],
+      "kind": "station",
+      "operator": "WMO WIS2",
+      "product_id": "WIS2 Global Discovery and SYNOP BUFR4",
+      "name": "WMO Information System 2.0 Global Discovery Catalogue and SYNOP streams",
+      "representation": "observations",
+      "access": "wis2_feed",
+      "source_url": "https://wis2-gdc.weather.gc.ca/collections/wis2-discovery-metadata",
+      "notes": "Discover core and recommended datasets on WIS2 GDC, deduplicate Global Cache notifications by data_id and integrity hash, and decode traditional FM 12 SYNOP texts with synop-parse."
+    },
+    {
+      "countries": [],
+      "kind": "satellite",
+      "operator": "ESA Copernicus",
+      "product_id": "Sentinel-1 SAR",
+      "name": "Copernicus Sentinel-1 C-band Synthetic Aperture Radar",
+      "representation": "native_grid",
+      "access": "provider_catalog",
+      "source_url": "https://dataspace.copernicus.eu/",
+      "notes": "All-weather C-band SAR backscatter (GRD/SLC) and OCN ocean surface wind/swell products via Copernicus Data Space Ecosystem."
+    },
+    {
+      "countries": [],
+      "kind": "hydrology",
+      "operator": "NASA / CNES",
+      "product_id": "SWOT",
+      "name": "Surface Water and Ocean Topography KaRIn products",
+      "representation": "native_grid",
+      "access": "provider_catalog",
+      "source_url": "https://podaac.jpl.nasa.gov/SWOT",
+      "notes": "Ka-band Radar Interferometer wide-swath inland water surface elevation, river slope, lake storage, and coastal ocean sea-surface height via NASA Earthdata PO.DAAC."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "sounding",
+      "operator": "U.S. Department of Energy ARM",
+      "product_id": "ARM Datastreams",
+      "name": "Atmospheric Radiation Measurement profiler, lidar, disdrometer, and AERI archives",
+      "representation": "point_profiles",
+      "access": "request_based",
+      "source_url": "https://adc.arm.gov/discovery/",
+      "notes": "Fixed (SGP, NSA, ENA) and mobile facility NetCDF datastreams carrying integer bitmask qc_<var> quality flags through ARM Data Center Discovery orders."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "reanalysis",
+      "operator": "NOAA Storm Prediction Center",
+      "product_id": "SPC SFCOA",
+      "name": "SPC Hourly Surface Objective Mesoanalysis",
+      "representation": "rendered_image",
+      "access": "https_api",
+      "source_url": "https://www.spc.noaa.gov/exper/mesoanalysis/",
+      "notes": "Hourly 40-km CONUS observation-blended RAP analyses across 12 sectors (GIF contours and point JSON/HTML queries; IEM RAP/HRRR/RTMA GRIB2 archives support numeric recomputes)."
+    },
+    {
+      "countries": [],
+      "kind": "sounding",
+      "operator": "Nevada Geodetic Laboratory",
+      "product_id": "UNR IGS20 GNSS Troposphere",
+      "name": "Global 5-minute SINEX tropospheric zenith delay archives",
+      "representation": "point_series",
+      "access": "file_archive",
+      "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/trop/",
+      "notes": "Keyless yearly ZIPs of daily SINEX .trop.gz files reporting TROTOT (ZTD mm); derive Saastamoinen ZHD and Bevis PWV with gnss-pwv."
+    },
+    {
+      "countries": [
+        "DK"
+      ],
+      "kind": "radar",
+      "operator": "Danish Meteorological Institute",
+      "product_id": "DMI Open Data Radar",
+      "name": "DMI ODIM HDF5 single-site polar volumes and composites",
+      "representation": "native_volume",
+      "access": "https_api",
+      "source_url": "https://opendataapi.dmi.dk/v1/radardata/collections",
+      "notes": "Keyless CC BY 4.0 STAC/OGC API (180-day rolling window) serving ODIM_H5 volume, pseudoCappi, and 500 m composite files; inspect metadata and samples with odim-inspect."
+    },
+    {
+      "countries": [
+        "NL"
+      ],
+      "kind": "radar",
+      "operator": "KNMI",
+      "product_id": "KNMI Open Data Radar",
+      "name": "KNMI Herwijnen and Den Helder volumes and precipitation composites",
+      "representation": "native_volume",
+      "access": "provider_catalog",
+      "source_url": "https://dataplatform.knmi.nl/group/precipitation",
+      "notes": "CC BY 4.0 datasets via KNMI Data Platform (free API key required) including full 5-min ODIM polar volumes and gauge-adjusted 5-min accumulations."
+    },
+    {
+      "countries": [
+        "HU"
+      ],
+      "kind": "radar",
+      "operator": "HungaroMet",
+      "product_id": "HungaroMet ODP Radar",
+      "name": "Hungarian 5-minute national reflectivity composites",
+      "representation": "numeric_grid",
+      "access": "file_index",
+      "source_url": "https://odp.met.hu/weather/radar/composite/nc/",
+      "notes": "Keyless zipped NetCDF 5-min composites (refl2D, refl2D_pscappi, refl3D) under HungaroMet ODP attribution terms."
+    },
+    {
+      "countries": [
+        "TW"
+      ],
+      "kind": "radar",
+      "operator": "Central Weather Administration",
+      "product_id": "CWA QPESUMS",
+      "name": "Taiwan QPESUMS reflectivity composite grid",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://data.gov.tw/en/datasets/76629",
+      "notes": "10-minute 0.0125-degree (921x881) dBZ composite over Taiwan; REST metadata on data.gov.tw with downloads via registered CWA Open Data Portal key."
+    }
+  ]
+}

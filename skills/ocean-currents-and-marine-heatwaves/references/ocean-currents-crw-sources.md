@@ -1,0 +1,21 @@
+# Ocean currents, Coral Reef Watch, and sea-level sources
+
+| Producer & archive | Quantities & geometry | Format, sentinels, & quirks | Access & reuse terms |
+| --- | --- | --- | --- |
+| **NOAA RTOFS Global `1/12°`** | `u_velocity`, `v_velocity`, `sst`, `sss`, `ssh`, `mld` on `3298 × 4500` tripolar curvilinear `(Y, X)` grid | NetCDF4 (`Latitude[Y, X]`, `Longitude[Y, X]`). Check NOMADS `rtofs/prod/` when `s3://noaa-nws-rtofs-pds` active-day prefixes lag. | Keyless HTTPS & AWS S3; U.S. public domain. [NOMADS RTOFS Prod](https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtofs/prod/) · [NOAA RTOFS S3](https://noaa-nws-rtofs-pds.s3.amazonaws.com/?list-type=2&delimiter=/&max-keys=10) |
+| **NOAA Coral Reef Watch v3.1 & Virtual Stations** | `5 km` global `degree_heating_week` (`3600 × 7200`, `°C-weeks`), `HotSpot`, `SSTA`, & daily `BAA` (`0–5`) | NetCDF4 on STAR + `.txt` Virtual Stations. `coastwatch.pfeg.noaa.gov` ERDDAP returned `HTTP 200` on the tested Linux host while timing out locally on Windows. | Keyless HTTPS; U.S. public domain. [CRW 5 km Product](https://coralreefwatch.noaa.gov/product/5km/index.php) · [CRW 2026 DHW Dir](https://www.star.nesdis.noaa.gov/pub/sod/mecb/crw/data/5km/v3.1_op/nc/v1.0/daily/dhw/2026/) · [Florida Keys VS `.txt`](https://coralreefwatch.noaa.gov/product/vs/data/florida_keys.txt) |
+| **PSMSL Revised Local Reference (RLR)** | Monthly relative sea level (`mm`, `1800s–present`) across global tide gauges | Semicolon CSV (`year_dec; height_mm; missing_days; flags`); `-99999` missing sentinel, `flags != '000'`, **`7000 mm` arbitrary RLR offset**. | Keyless HTTPS; open scientific reuse (cite PSMSL & Holgate et al.). [PSMSL Obtaining Data](https://psmsl.org/data/obtaining/) · [PSMSL Station `12` RLR](https://psmsl.org/data/obtaining/rlr.monthly.data/12.rlrdata) |
+| **UHSLC Fast Delivery & Research Quality** | Global hourly & daily tide-gauge sea level (`mm`) | Headerless CSV (`YYYY,MM,DD,HH,level_mm`); **`-32767`** missing sentinel. | Keyless HTTPS; open scientific reuse. [UHSLC Data Portal](https://uhslc.soest.hawaii.edu/data/) · [UHSLC `h057.csv` Honolulu](https://uhslc.soest.hawaii.edu/data/csv/fast/hourly/h057.csv) |
+
+## Verified decodes (December 8, 2026)
+
+| Source & sample | Size & SHA-256 | Decoded ocean, bleaching, & sea-level checks |
+| --- | --- | --- |
+| **NOAA RTOFS `rtofs.20261208/rtofs_glo_2ds_n000_prog.nc`** | `156,074,538 B` · `4a61a1cc41859a24e9a601c1badff889399df188f4fe36878fae2d59fb19da14` | `(MT=1, Layer=1, Y=3298, X=4500)` tripolar grid (`8,956,636` valid ocean cells); max surface current `hypot(u_velocity, v_velocity) =` **`3.183 m/s` (`6.19 kt`)**. |
+| **NOAA CRW `ct5km_dhw_v3.1_20261207.nc` & `florida_keys.txt`** | `5,161,638 B` (`fea534d3...`) · VS `1,271,576 B` (`0a6a6e2b...`) | `(3600, 7200)` global `5 km`: `13,341,725` valid pixels, `max_dhw = 98.76 °C-weeks`, **`2,021,565`** `>= 4`, **`1,214,384`** `>= 8`. VS (`15,315` rows `1985–2026-12-06`): `1,568` `BAA >= 2` days; ERDDAP `index.json` returned `HTTP 200` (`8,466 B`) on the tested Linux host. |
+| **PSMSL `12.rlrdata` (The Battery, NY)** | `53,040 B` · `bbe8cf7bb906f1505bb2850e1a63080fe2e501b5e81906e02727c1964ba7981f` | `2,040` rows (`1856.0417–2025.9583`), `190` `-99999` missing, `0` flagged: `1860–1889` mean `6,715.9 mm` -> `1995–2024` `7,138.6 mm` (**`+422.7 mm`**, **`2.961 mm/yr`**). |
+| **UHSLC `h057.csv` (Honolulu, HI)** | `18,752,608 B` · `1f9a38bd79ab445c7a5ce762e8adbe6acc7c006df0420024ff1c6ec480ce9cec` | `1,067,966` hourly rows (`1905-01-01 10:00`–`2026-10-31 23:00`), `14,209` `-32767` missing rows, valid levels `457–2,182 mm`. |
+
+### Hosted replay
+
+Read the 2D `Latitude` and `Longitude` arrays on RTOFS curvilinear grids and record RLR datum differences separately from absolute elevation. For static CRW v3.1 NetCDFs, use STAR if ERDDAP times out. For coupled `CPC`/`PSL` ENSO indices (`ersst5`, `soi`, `MEIv2`, `DMI`), RTOFS `2ds_diag` (`mixed_layer_thickness` `0.51–721.66 m`, `ssh`), and Argo tropical Pacific `D20` thermocline (`131.07 dbar`) and barrier-layer thickness (`6.84 dbar`), see [ENSO and tropical ocean diagnostics](../../enso-and-tropical-ocean-diagnostics/SKILL.md). For standalone Python RTOFS tripolar indexing, CRW `DHW`, and PSMSL `7000 mm` recipes, see [ocean currents and CRW recipes](ocean-currents-crw-recipes.md).

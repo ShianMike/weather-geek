@@ -1,0 +1,1589 @@
+{
+  "source_checked_on": "2026-12-10",
+  "sites": [
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "BOR",
+      "wmo_id": "10103",
+      "name": "Borkum",
+      "location": "Borkum, Germany",
+      "latitude": 53.564129,
+      "longitude": 6.748317,
+      "antenna_elevation_m": 36.52,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "BOO",
+      "wmo_id": "10132",
+      "name": "Boostedt",
+      "location": "Boostedt, Germany",
+      "latitude": 54.004381,
+      "longitude": 10.046899,
+      "antenna_elevation_m": 125,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "DRS",
+      "wmo_id": "10488",
+      "name": "Dresden",
+      "location": "Dresden, Germany",
+      "latitude": 51.124639,
+      "longitude": 13.768639,
+      "antenna_elevation_m": 263,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "EIS",
+      "wmo_id": "10780",
+      "name": "Eisberg",
+      "location": "Eisberg, Germany",
+      "latitude": 49.540667,
+      "longitude": 12.402788,
+      "antenna_elevation_m": 799,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "ESS",
+      "wmo_id": "10410",
+      "name": "Essen",
+      "location": "Essen, Germany",
+      "latitude": 51.405649,
+      "longitude": 6.967111,
+      "antenna_elevation_m": 185,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "FBG",
+      "wmo_id": "10908",
+      "name": "Feldberg",
+      "location": "Feldberg, Germany",
+      "latitude": 47.873611,
+      "longitude": 8.003611,
+      "antenna_elevation_m": 1516,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "FLD",
+      "wmo_id": "10440",
+      "name": "Flechtdorf",
+      "location": "Flechtdorf, Germany",
+      "latitude": 51.311197,
+      "longitude": 8.801998,
+      "antenna_elevation_m": 628,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "HNR",
+      "wmo_id": "10339",
+      "name": "Hannover",
+      "location": "Hannover, Germany",
+      "latitude": 52.460083,
+      "longitude": 9.694533,
+      "antenna_elevation_m": 98,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "ISN",
+      "wmo_id": "10873",
+      "name": "Isen",
+      "location": "Isen, Germany",
+      "latitude": 48.174705,
+      "longitude": 12.101779,
+      "antenna_elevation_m": 678,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "MEM",
+      "wmo_id": "10950",
+      "name": "Memmingen",
+      "location": "Memmingen, Germany",
+      "latitude": 48.042145,
+      "longitude": 10.219222,
+      "antenna_elevation_m": 724,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "NEU",
+      "wmo_id": "10557",
+      "name": "Neuhaus",
+      "location": "Neuhaus, Germany",
+      "latitude": 50.500114,
+      "longitude": 11.135034,
+      "antenna_elevation_m": 880,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "NHB",
+      "wmo_id": "10605",
+      "name": "Neuheilenbach",
+      "location": "Neuheilenbach, Germany",
+      "latitude": 50.109656,
+      "longitude": 6.548328,
+      "antenna_elevation_m": 586,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "OFT",
+      "wmo_id": "10629",
+      "name": "Offenthal",
+      "location": "Offenthal, Germany",
+      "latitude": 49.984745,
+      "longitude": 8.712933,
+      "antenna_elevation_m": 246,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "PRO",
+      "wmo_id": "10392",
+      "name": "Prötzel",
+      "location": "Prötzel, Germany",
+      "latitude": 52.648667,
+      "longitude": 13.858212,
+      "antenna_elevation_m": 194,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "aliases": [
+        "Proetzel"
+      ],
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "ROS",
+      "wmo_id": "10169",
+      "name": "Rostock",
+      "location": "Rostock, Germany",
+      "latitude": 54.17566,
+      "longitude": 12.058076,
+      "antenna_elevation_m": 37,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "TUR",
+      "wmo_id": "10832",
+      "name": "Türkheim",
+      "location": "Türkheim, Germany",
+      "latitude": 48.585379,
+      "longitude": 9.782675,
+      "antenna_elevation_m": 768,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "aliases": [
+        "Tuerkheim"
+      ],
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "UMD",
+      "wmo_id": "10356",
+      "name": "Ummendorf",
+      "location": "Ummendorf, Germany",
+      "latitude": 52.160096,
+      "longitude": 11.176091,
+      "antenna_elevation_m": 185,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "operator": "Deutscher Wetterdienst",
+      "site_id": "MHP",
+      "wmo_id": "10962",
+      "name": "Hohenpeißenberg",
+      "location": "Hohenpeißenberg, Germany",
+      "latitude": 47.801514,
+      "longitude": 11.009294,
+      "antenna_elevation_m": 1006,
+      "vertical_reference": "m ü. NN (German Normalnull)",
+      "source_inventory_date": "2024-06-04",
+      "aliases": [
+        "Hohenpeissenberg"
+      ],
+      "source_url": "https://www.dwd.de/DE/derdwd/messnetz/atmosphaerenbeobachtung/_functions/Teasergroup/Koordinaten_Radarstandorte_Windprofiler.pdf?__blob=publicationFile&v=3#page=1"
+    },
+    {
+      "countries": [
+        "PH"
+      ],
+      "operator": "PAGASA",
+      "site_id": "98646",
+      "name": "Tagaytay",
+      "location": "Tagaytay, Cavite",
+      "latitude": 14.142139,
+      "longitude": 121.022278,
+      "aliases": [
+        "Tagaytay Radar"
+      ],
+      "source_url": "https://www.typhooncommittee.org/docs/TCP-23EDITION2026.pdf#page=57"
+    },
+    {
+      "countries": [
+        "PH"
+      ],
+      "operator": "PAGASA",
+      "site_id": "98637",
+      "name": "Mactan",
+      "location": "Mactan, Cebu",
+      "latitude": 10.322722,
+      "longitude": 123.980281,
+      "aliases": [
+        "Mactan Radar"
+      ],
+      "source_url": "https://www.typhooncommittee.org/docs/TCP-23EDITION2026.pdf#page=57"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47695",
+      "name": "Tokyo",
+      "location": "Kashiwa, Chiba",
+      "latitude": 35.859722,
+      "longitude": 139.959722,
+      "aliases": [
+        "Tokyo radar",
+        "Meteorological College"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47773",
+      "name": "Osaka",
+      "location": "Mount Takayasu, Yao, Osaka",
+      "latitude": 34.616389,
+      "longitude": 135.656389,
+      "aliases": [
+        "Osaka radar",
+        "Takayasu-yama"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "AU"
+      ],
+      "operator": "Bureau of Meteorology",
+      "site_id": "71",
+      "name": "Sydney (Terrey Hills)",
+      "location": "Terrey Hills, New South Wales",
+      "latitude": -33.701,
+      "longitude": 151.21,
+      "aliases": [
+        "Sydney radar",
+        "Terrey Hills"
+      ],
+      "source_url": "https://www.bom.gov.au/australia/radar/info/nsw_info.shtml#terrey-hills71"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KTLX",
+      "name": "Oklahoma City",
+      "location": "Twin Lakes, Oklahoma",
+      "latitude": 35.33336,
+      "longitude": -97.27776,
+      "aliases": [
+        "KTLX",
+        "Twin Lakes"
+      ],
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/07/KTLX/KTLX20240507_021123_V06"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KFWS",
+      "name": "Dallas/Fort Worth",
+      "location": "Fort Worth, Texas",
+      "latitude": 32.573,
+      "longitude": -97.30315,
+      "antenna_elevation_m": 236.83,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KOKX",
+      "name": "New York City",
+      "location": "Upton, New York",
+      "latitude": 40.865528,
+      "longitude": -72.863917,
+      "antenna_elevation_m": 60.66,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KTBW",
+      "name": "Tampa Bay Area",
+      "location": "Tampa, Florida",
+      "latitude": 27.7055,
+      "longitude": -82.401778,
+      "antenna_elevation_m": 37.19,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KHGX",
+      "name": "Houston/Galveston",
+      "location": "League City, Texas",
+      "latitude": 29.4719,
+      "longitude": -95.078733,
+      "antenna_elevation_m": 35.05,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KATX",
+      "name": "Seattle/Tacoma",
+      "location": "Camano Island, Washington",
+      "latitude": 48.194611,
+      "longitude": -122.49569,
+      "antenna_elevation_m": 195.68,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KLOT",
+      "name": "Chicago",
+      "location": "Romeoville, Illinois",
+      "latitude": 41.604444,
+      "longitude": -88.084444,
+      "antenna_elevation_m": 231.65,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KDVN",
+      "name": "Davenport",
+      "location": "Davenport, Iowa",
+      "latitude": 41.611667,
+      "longitude": -90.580833,
+      "antenna_elevation_m": 259.38,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "NOAA NEXRAD",
+      "site_id": "KDGX",
+      "name": "Jackson",
+      "location": "Brandon, Mississippi",
+      "latitude": 32.279944,
+      "longitude": -89.984444,
+      "antenna_elevation_m": 185.62,
+      "vertical_reference": "meters above mean sea level (NCEI HOMR station elevation)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.roc.noaa.gov/branches/program-branch/site-id-database/site-id-network-sites.php",
+      "coordinate_source_url": "https://www.ncei.noaa.gov/access/homr/file/nexrad-stations.txt",
+      "aliases": [
+        "Jackson/Brandon"
+      ]
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "FAA Terminal Doppler Weather Radar",
+      "site_id": "TDAL",
+      "name": "Dallas Love Field",
+      "location": "Dallas, Texas",
+      "latitude": 32.926,
+      "longitude": -96.968,
+      "antenna_elevation_m": 189.59,
+      "vertical_reference": "meters above mean sea level (NWS radar station API)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.weather.gov/media/tg/tdwr-radar-list.pdf",
+      "coordinate_source_url": "https://api.weather.gov/radar/stations"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "FAA Terminal Doppler Weather Radar",
+      "site_id": "TBOS",
+      "name": "Boston Logan",
+      "location": "Boston, Massachusetts",
+      "latitude": 42.158,
+      "longitude": -70.933,
+      "antenna_elevation_m": 80.47,
+      "vertical_reference": "meters above mean sea level (NWS radar station API)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.weather.gov/media/tg/tdwr-radar-list.pdf",
+      "coordinate_source_url": "https://api.weather.gov/radar/stations"
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "operator": "FAA Terminal Doppler Weather Radar",
+      "site_id": "TPHL",
+      "name": "Philadelphia",
+      "location": "Philadelphia, Pennsylvania",
+      "latitude": 39.949,
+      "longitude": -75.069,
+      "antenna_elevation_m": 46.63,
+      "vertical_reference": "meters above mean sea level (NWS radar station API)",
+      "source_inventory_date": "2026-12-10",
+      "source_url": "https://www.weather.gov/media/tg/tdwr-radar-list.pdf",
+      "coordinate_source_url": "https://api.weather.gov/radar/stations"
+    },
+    {
+      "countries": [
+        "AU"
+      ],
+      "operator": "Bureau of Meteorology",
+      "site_id": "39",
+      "name": "Halls Creek",
+      "location": "Halls Creek Meteorological Office, Western Australia",
+      "latitude": -18.23,
+      "longitude": 127.66,
+      "aliases": [
+        "Halls Creek Radar"
+      ],
+      "source_url": "https://www.bom.gov.au/australia/radar/info/wa_info.shtml#halls-creek39"
+    },
+    {
+      "countries": [
+        "CZ"
+      ],
+      "operator": "CHMI",
+      "site_id": "CZSKA",
+      "wmo_id": "11718",
+      "name": "Skalka",
+      "location": "Skalky, Czechia",
+      "latitude": 49.5011,
+      "longitude": 16.7885,
+      "antenna_elevation_m": 767,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-11718",
+      "aliases": [
+        "Skalky",
+        "czska"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "CZ"
+      ],
+      "operator": "CHMI",
+      "site_id": "CZBRD",
+      "wmo_id": "11480",
+      "name": "Brdy",
+      "location": "Brdy-Praha, Czechia",
+      "latitude": 49.6583,
+      "longitude": 13.8178,
+      "antenna_elevation_m": 916,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-11480",
+      "aliases": [
+        "Brdy-Praha",
+        "czbrd"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "SK"
+      ],
+      "operator": "SHMU",
+      "site_id": "SKJAV",
+      "wmo_id": "11812",
+      "name": "Javorina",
+      "location": "Malý Javorník, Slovakia",
+      "latitude": 48.2556,
+      "longitude": 17.1524,
+      "antenna_elevation_m": 600,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-11812",
+      "aliases": [
+        "Malý Javorník",
+        "skjav"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "SK"
+      ],
+      "operator": "SHMU",
+      "site_id": "SKKOJ",
+      "wmo_id": "11958",
+      "name": "Kojšovská hoľa",
+      "location": "Kojšovská hoľa, Slovakia",
+      "latitude": 48.7827,
+      "longitude": 20.9873,
+      "antenna_elevation_m": 1256,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-11958",
+      "aliases": [
+        "skkoj"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "CH"
+      ],
+      "operator": "MeteoSwiss",
+      "site_id": "CHALB",
+      "wmo_id": "6661",
+      "name": "Albis",
+      "location": "Albis ridge, Hausen am Albis, Switzerland",
+      "latitude": 47.2843,
+      "longitude": 8.512,
+      "antenna_elevation_m": 938,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-06661",
+      "aliases": [
+        "chalb"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "CH"
+      ],
+      "operator": "MeteoSwiss",
+      "site_id": "CHDOL",
+      "wmo_id": "6699",
+      "name": "La Dôle",
+      "location": "La Dôle, Switzerland",
+      "latitude": 46.4251,
+      "longitude": 6.0994,
+      "antenna_elevation_m": 1682,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-06699",
+      "aliases": [
+        "La Dole",
+        "chdol"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "CH"
+      ],
+      "operator": "MeteoSwiss",
+      "site_id": "CHLEM",
+      "wmo_id": "6768",
+      "name": "Monte Lema",
+      "location": "Monte Lema, Switzerland",
+      "latitude": 46.0408,
+      "longitude": 8.8332,
+      "antenna_elevation_m": 1626,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-06768",
+      "aliases": [
+        "chlem"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "PL"
+      ],
+      "operator": "IMGW-PIB",
+      "site_id": "PLBRZ",
+      "wmo_id": "12568",
+      "name": "Brzuchania",
+      "location": "Brzuchania, Poland",
+      "latitude": 50.3942,
+      "longitude": 20.083228,
+      "antenna_elevation_m": 434.4,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-12568",
+      "aliases": [
+        "plbrz"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "PL"
+      ],
+      "operator": "IMGW-PIB",
+      "site_id": "PLRZE",
+      "wmo_id": "12579",
+      "name": "Rzeszów",
+      "location": "Rzeszów, Poland",
+      "latitude": 50.1141,
+      "longitude": 22.037,
+      "antenna_elevation_m": 241.1,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-12579",
+      "aliases": [
+        "Rzeszow",
+        "plrze"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FI"
+      ],
+      "operator": "FMI",
+      "site_id": "FIKOR",
+      "wmo_id": "2933",
+      "name": "Korppoo",
+      "location": "Rumar, Parainen, Finland",
+      "latitude": 60.1285,
+      "longitude": 21.6434,
+      "antenna_elevation_m": 61,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-02933",
+      "aliases": [
+        "KOR",
+        "Korpo",
+        "fikor"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FI"
+      ],
+      "operator": "FMI",
+      "site_id": "FIKES",
+      "wmo_id": "2995",
+      "name": "Kesälahti",
+      "location": "Kesälahti, Kitee, Finland",
+      "latitude": 61.9069,
+      "longitude": 29.7977,
+      "antenna_elevation_m": 174,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20010-0-02995",
+      "aliases": [
+        "fikes"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "FI"
+      ],
+      "operator": "FMI",
+      "site_id": "FIIKA",
+      "wmo_id": "2941",
+      "name": "Ikaalinen",
+      "location": "Ikaalinen, Finland",
+      "latitude": 61.7673,
+      "longitude": 23.0764,
+      "aliases": [
+        "IKAL",
+        "fiika"
+      ],
+      "status": "archived (listed in the EUMETNET OPERA archived-radar database, 2026-12-04 snapshot)",
+      "source_inventory_date": "2026-12-04",
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "NO"
+      ],
+      "operator": "MET Norway",
+      "site_id": "NOHUR",
+      "wmo_id": "1498",
+      "name": "Hurum",
+      "location": "Hurum, Norway",
+      "latitude": 59.627208,
+      "longitude": 10.564452,
+      "antenna_elevation_m": 362.7,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-578-0-nohur",
+      "aliases": [
+        "nohur"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "NO"
+      ],
+      "operator": "MET Norway",
+      "site_id": "NOAND",
+      "wmo_id": "1018",
+      "name": "Andøya",
+      "location": "Andøya, Norway",
+      "latitude": 69.241361,
+      "longitude": 16.002831,
+      "antenna_elevation_m": 441,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-578-0-noand",
+      "aliases": [
+        "Andoya",
+        "noand"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "NO"
+      ],
+      "operator": "MET Norway",
+      "site_id": "NOHFJ",
+      "wmo_id": "1377",
+      "name": "Hafjell",
+      "location": "Hafjell, Norway",
+      "latitude": 61.2318,
+      "longitude": 10.5273,
+      "antenna_elevation_m": 1080.1,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-578-0-nohfj",
+      "aliases": [
+        "nohfj"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "SE"
+      ],
+      "operator": "SMHI",
+      "site_id": "SEKRN",
+      "wmo_id": "2032",
+      "name": "Kiruna",
+      "location": "Kiruna, Sweden",
+      "latitude": 67.708758,
+      "longitude": 20.617791,
+      "antenna_elevation_m": 647.2,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-2032",
+      "aliases": [
+        "sekrn"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "SE"
+      ],
+      "operator": "SMHI",
+      "site_id": "SEANG",
+      "wmo_id": "2606",
+      "name": "Ängelholm",
+      "location": "Ängelholm, Sweden",
+      "latitude": 56.367452,
+      "longitude": 12.851691,
+      "antenna_elevation_m": 209.2,
+      "vertical_reference": "meters above mean sea level (EUMETNET OPERA database)",
+      "source_inventory_date": "2026-12-04",
+      "wigos_id": "0-20000-0-2606",
+      "aliases": [
+        "Angelholm",
+        "seang"
+      ],
+      "source_url": "https://www.eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47415",
+      "name": "Sapporo",
+      "location": "Mt. Kenashi-yama, Otaru, Hokkaido",
+      "latitude": 43.13889,
+      "longitude": 141.00972,
+      "antenna_elevation_m": 749.0,
+      "antenna_height_above_ground_m": 49.0,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Sapporo radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47590",
+      "name": "Sendai",
+      "location": "Sendai Regional Headquarters, Miyagino-ku, Sendai, Miyagi",
+      "latitude": 38.26222,
+      "longitude": 140.89722,
+      "antenna_elevation_m": 98.0,
+      "antenna_height_above_ground_m": 60.1,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Sendai radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47636",
+      "name": "Nagoya",
+      "location": "Nagoya Local Meteorological Office, Chikusa-ku, Nagoya, Aichi",
+      "latitude": 35.16806,
+      "longitude": 136.96528,
+      "antenna_elevation_m": 73.1,
+      "antenna_height_above_ground_m": 22.0,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Nagoya radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47806",
+      "name": "Fukuoka",
+      "location": "Mt. Sefuri-san, Kanzaki, Saga",
+      "latitude": 33.43444,
+      "longitude": 130.35694,
+      "antenna_elevation_m": 983.2,
+      "antenna_height_above_ground_m": 17.0,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Fukuoka radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47937",
+      "name": "Okinawa",
+      "location": "Itokazu, Nanjo, Okinawa",
+      "latitude": 26.15333,
+      "longitude": 127.765,
+      "antenna_elevation_m": 208.4,
+      "antenna_height_above_ground_m": 21.9,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Okinawa radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "operator": "Japan Meteorological Agency",
+      "site_id": "47920",
+      "name": "Ishigakijima",
+      "location": "Mt. Omoto-dake, Ishigaki, Okinawa",
+      "latitude": 24.42667,
+      "longitude": 124.18222,
+      "antenna_elevation_m": 533.5,
+      "antenna_height_above_ground_m": 17.5,
+      "vertical_reference": "meters above sea level (JMA weather radar site table)",
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "Ishigakijima radar"
+      ],
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html"
+    },
+    {
+      "countries": [
+        "CA"
+      ],
+      "operator": "Environment and Climate Change Canada",
+      "site_id": "WKR",
+      "name": "King City",
+      "location": "King City, Ontario",
+      "latitude": 43.96389,
+      "longitude": -79.57361,
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "CASKR",
+        "CWKR"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/King_City_weather_radar_station"
+    },
+    {
+      "countries": [
+        "CA"
+      ],
+      "operator": "McGill University",
+      "site_id": "XME",
+      "name": "McGill",
+      "location": "J. S. Marshall Radar Observatory, Sainte-Anne-de-Bellevue, Quebec",
+      "latitude": 45.4241,
+      "longitude": -73.9374,
+      "source_inventory_date": "2026-12-10",
+      "aliases": [
+        "McGill radar",
+        "Marshall Radar Observatory"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/J._S._Marshall_Radar_Observatory"
+    },
+    {
+      "countries": [
+        "CO"
+      ],
+      "operator": "IDEAM",
+      "site_id": "1399BOG",
+      "name": "Bogotá",
+      "location": "Bogotá, Colombia",
+      "latitude": 4.67517,
+      "longitude": -74.11398,
+      "antenna_elevation_m": 2570.0,
+      "vertical_reference": "meters above mean sea level (CfRadial volume metadata in 1399BOG-20230816-000026-PPIVol-78b7.nc, decoded 2026-12-09)",
+      "source_inventory_date": "2026-12-09",
+      "aliases": [
+        "Bogota"
+      ],
+      "source_url": "https://registry.opendata.aws/ideam-radares/",
+      "coordinate_source_url": "https://s3-radaresideam.s3.amazonaws.com/l2_data/2023/08/16/Bogota/1399BOG-20230816-000026-PPIVol-78b7.nc"
+    },
+    {
+      "countries": [
+        "CO"
+      ],
+      "operator": "IDEAM",
+      "site_id": "COR",
+      "name": "Corozal",
+      "location": "Corozal, Colombia",
+      "latitude": 9.331,
+      "longitude": -75.283,
+      "antenna_elevation_m": 143.0,
+      "vertical_reference": "meters above mean sea level (Vaisala IRIS RAW header in COR230816142901.RAWD3WP, decoded 2026-12-09)",
+      "source_inventory_date": "2026-12-09",
+      "aliases": [
+        "Corozal radar"
+      ],
+      "source_url": "https://registry.opendata.aws/ideam-radares/",
+      "coordinate_source_url": "https://s3-radaresideam.s3.amazonaws.com/l2_data/2023/08/16/Corozal/COR230816142901.RAWD3WP"
+    }
+  ],
+  "products": [
+    {
+      "countries": [
+        "PH"
+      ],
+      "kind": "radar",
+      "operator": "PAGASA",
+      "product_id": "PAGASA radar viewer",
+      "name": "Radar imagery",
+      "representation": "rendered_image",
+      "access": "viewer",
+      "source_url": "https://www.pagasa.dost.gov.ph/radar",
+      "notes": "Use the regional radar workshop report or ask PAGASA for file availability for a date and site."
+    },
+    {
+      "countries": [
+        "PH"
+      ],
+      "kind": "station",
+      "operator": "PAGASA",
+      "product_id": "core.surface-based-observations.synop",
+      "name": "Philippine fixed-land SYNOP",
+      "representation": "observations",
+      "access": "wis2_feed",
+      "source_url": "https://wis2-gdc.weather.gc.ca/collections/wis2-discovery-metadata/items/urn%3Awmo%3Amd%3Aph-pagasa%3Acore.surface-based-observations.synop?f=html",
+      "notes": "Use the WIS2 record to resolve current delivery and access."
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "kind": "radar",
+      "operator": "Japan Meteorological Agency",
+      "product_id": "JMA weather radar",
+      "name": "Radar observation network and precipitation examples",
+      "representation": "documentation",
+      "access": "site_inventory",
+      "source_url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+      "notes": "Includes radar location metadata. Check the product-specific route for files."
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "kind": "station",
+      "operator": "Japan Meteorological Agency",
+      "product_id": "AMeDAS",
+      "name": "Automated Meteorological Data Acquisition System",
+      "representation": "observations",
+      "access": "provider_catalog",
+      "source_url": "https://www.data.jma.go.jp/developer/weatherdataguide/appendix/1-1-a.html",
+      "notes": "Variable availability differs among stations."
+    },
+    {
+      "countries": [
+        "AU"
+      ],
+      "kind": "radar",
+      "operator": "Bureau of Meteorology",
+      "product_id": "IDR00004",
+      "name": "Australian national radar mosaic image",
+      "representation": "rendered_image",
+      "access": "documented_image_feed",
+      "source_url": "https://www.bom.gov.au/catalogue/Bureau_of_Meteorology_radar_images_user_guide.pdf",
+      "notes": "Check documented delivery, access rules, and time coverage."
+    },
+    {
+      "countries": [
+        "AU"
+      ],
+      "kind": "station",
+      "operator": "Bureau of Meteorology",
+      "product_id": "Weather Station Directory",
+      "name": "Australian station observations",
+      "representation": "observations",
+      "access": "provider_catalog",
+      "source_url": "https://www.bom.gov.au/climate/data/stations/",
+      "notes": "Station metadata, historical availability, and data request routes."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "radar",
+      "operator": "NOAA NEXRAD",
+      "product_id": "NEXRAD Level II",
+      "name": "Native radar volumes",
+      "representation": "native_volume",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-nexrad/",
+      "notes": "Select the volume by station and observation time."
+    },
+    {
+      "countries": [
+        "CA"
+      ],
+      "kind": "radar",
+      "operator": "ECCC MSC GeoMet",
+      "product_id": "North American radar composite",
+      "name": "Radar composite WMS",
+      "representation": "rendered_image",
+      "access": "web_map_service",
+      "source_url": "https://eccc-msc.github.io/open-data/msc-data/obs_radar/readme_radar_en/",
+      "notes": "Check the served layer and its documented output type."
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "kind": "radar",
+      "operator": "Deutscher Wetterdienst",
+      "product_id": "RADOLAN",
+      "name": "Gridded radar precipitation products",
+      "representation": "numeric_grid",
+      "access": "file_index",
+      "source_url": "https://opendata.dwd.de/weather/radar/radolan/",
+      "notes": "Select the required interval, grid and processing variant."
+    },
+    {
+      "countries": [
+        "DE"
+      ],
+      "kind": "radar",
+      "operator": "Deutscher Wetterdienst",
+      "product_id": "RADOLAN RW",
+      "name": "Gauge-adjusted one-hour precipitation depth",
+      "representation": "numeric_grid",
+      "access": "odim_hdf5_files",
+      "source_url": "https://opendata.dwd.de/weather/radar/radolan/rw/",
+      "archive_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/hourly/radolan/recent/hdf5/",
+      "notes": "Use radolan-fetch and radolan-pixel for a timestamped grid and quantitative cell values."
+    },
+    {
+      "countries": [
+        "BR"
+      ],
+      "kind": "station",
+      "operator": "INMET",
+      "product_id": "Automatic weather stations",
+      "name": "Brazilian automatic station observations",
+      "representation": "observations",
+      "access": "file_archive",
+      "source_url": "https://portal.inmet.gov.br/dadoshistoricos",
+      "notes": "Check the year, station index and collection quality guidance."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "satellite",
+      "operator": "NOAA",
+      "product_id": "ABI Level 2 CMI",
+      "name": "GOES-R Cloud and Moisture Imagery",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://www.ncei.noaa.gov/products/goes-terrestrial-weather-abi-glm",
+      "notes": "Choose the platform, scan sector and single band."
+    },
+    {
+      "countries": [
+        "JP",
+        "PH",
+        "AU"
+      ],
+      "kind": "satellite",
+      "operator": "Japan Meteorological Agency",
+      "product_id": "AHI-L1b-FLDK",
+      "name": "Himawari full-disk AHI",
+      "representation": "native_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-himawari/",
+      "notes": "Country tags are discovery hints. Confirm coverage and active platform for the actual coordinates and time."
+    },
+    {
+      "countries": [],
+      "kind": "satellite",
+      "operator": "EUMETSAT",
+      "product_id": "EO:EUM:DAT:0662",
+      "name": "Meteosat FCI Level 1c full-disk imagery",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://github.com/eumetsat/firecube-mtg-fci-l1c/blob/main/README.md",
+      "notes": "Select a band, covering chunks and a compatible scene."
+    },
+    {
+      "countries": [],
+      "kind": "station",
+      "operator": "NOAA Aviation Weather Center",
+      "product_id": "METAR",
+      "name": "Recent airport weather reports",
+      "representation": "observations",
+      "access": "https_api",
+      "source_url": "https://aviationweather.gov/data/api/",
+      "notes": "International reports. Weather station and time availability vary."
+    },
+    {
+      "countries": [],
+      "kind": "satellite",
+      "operator": "NASA GPM",
+      "product_id": "IMERG",
+      "name": "Multi-satellite gridded precipitation estimates",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://gpm.nasa.gov/data/imerg",
+      "notes": "Distinguish the Early, Late, and Final runs."
+    },
+    {
+      "countries": [],
+      "kind": "forecast",
+      "operator": "ECMWF",
+      "product_id": "ECMWF Open Data",
+      "name": "Operational forecast grids",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "notes": "Check the stream and when the requested lead was published."
+    },
+    {
+      "countries": [],
+      "kind": "reanalysis",
+      "operator": "Copernicus Climate Change Service / ECMWF",
+      "product_id": "ERA5",
+      "name": "ERA5 hourly global reanalysis",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/ecmwf-era5/",
+      "notes": "0.25-degree global grid from 1940 onward. Analysis-ready copies include gs://gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3 and the s3://nsf-ncar-era5/e5.oper.{an.sfc,an.pl,fc.sfc.accumu,invariant} prefixes. Use era5-info to resolve the exact grid node and object routes."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "sounding",
+      "operator": "NOAA National Weather Service",
+      "product_id": "BUFKIT",
+      "name": "BUFKIT point forecast soundings",
+      "representation": "point_profiles",
+      "access": "file_archive",
+      "source_url": "https://training.weather.gov/wdtd/tools/BUFKIT/",
+      "notes": "GEMPAK-style .buf text profiles published by NWS forecast offices (example office page: https://www.weather.gov/cae/bufkit.html). Decode a saved file with bufkit-parse."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "alert",
+      "operator": "NOAA National Weather Service",
+      "product_id": "api.weather.gov alerts",
+      "name": "Active watches, warnings, and advisories",
+      "representation": "cap_alerts",
+      "access": "https_api",
+      "source_url": "https://www.weather.gov/documentation/services-web-api",
+      "notes": "GeoJSON/CAP features with VTEC actions and UGC areas; alerts without a polygon cover their UGC zones instead. Use nws-alerts --area, nws-alerts --point, or nws-alerts --file for a saved response."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "radar",
+      "operator": "NOAA National Severe Storms Laboratory",
+      "product_id": "MRMS",
+      "name": "Multi-Radar Multi-Sensor products",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-mrms-pds/",
+      "notes": "Seamless radar mosaics and gauge-adjusted precipitation; project page at https://mrms.nssl.noaa.gov/."
+    },
+    {
+      "countries": [],
+      "kind": "radar",
+      "operator": "EUMETNET OPERA",
+      "product_id": "OPERA radar network data",
+      "name": "European radar composites and single-site volumes",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://www.eumetnet.eu/observations/weather-radar-network/",
+      "notes": "Site metadata is published in the OPERA radar database; composite and volume access runs through EUMETNET member routes."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "satellite",
+      "operator": "NOAA",
+      "product_id": "ABI Level 1b",
+      "name": "GOES-R Advanced Baseline Imager Level 1b radiances",
+      "representation": "native_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-goes/",
+      "notes": "Level 1b radiances per band and scan mode; objects are organized by satellite, year, day of year, and sector."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "satellite",
+      "operator": "NOAA",
+      "product_id": "GLM Level 2",
+      "name": "GOES-R Geostationary Lightning Mapper",
+      "representation": "native_records",
+      "access": "object_archive",
+      "source_url": "https://www.goes-r.gov/products/baseline-lightning.html",
+      "notes": "Lightning event, group, and cluster data; archived alongside ABI in the AWS noaa-goes buckets."
+    },
+    {
+      "countries": [],
+      "kind": "sounding",
+      "operator": "NOAA NCEI",
+      "product_id": "IGRA v2",
+      "name": "Integrated Global Radiosonde Archive",
+      "representation": "observations",
+      "access": "file_archive",
+      "source_url": "https://www.ncei.noaa.gov/products/weather-balloon/integrated-global-radiosonde-archive",
+      "notes": "Fixed-width global radiosonde soundings and derived data; resolve the station list before downloading."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "hydrology",
+      "operator": "U.S. Geological Survey Water Mission Area",
+      "product_id": "USGS water geoservices",
+      "name": "OGC WMS/WFS water data layers",
+      "representation": "geospatial_services",
+      "access": "ogc_services",
+      "source_url": "https://labs.waterdata.usgs.gov/geoserver/web/",
+      "notes": "GeoServer hosting continental-scale water layers, including real-time streamgages; enumerate layers with GetCapabilities."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "aigfs",
+      "name": "AI Global Forecast System grids",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-nws-graphcastgfs-pds/",
+      "notes": "Machine-learning global forecasts on the 0.25-degree grid, published as aigfs.{YYYYMMDD}/{cycle}/ objects in the noaa-nws-graphcastgfs-pds bucket."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "forecast",
+      "operator": "NOAA National Severe Storms Laboratory",
+      "product_id": "WoFS",
+      "name": "Warn-on-Forecast System ensemble",
+      "representation": "ensemble_grids",
+      "access": "provider_catalog",
+      "source_url": "https://wof.nssl.noaa.gov/",
+      "notes": "Rapidly updating 3-km probabilistic severe weather guidance; check the project page for the current data-sharing route."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "reanalysis",
+      "operator": "NOAA NCEP",
+      "product_id": "URMA",
+      "name": "Unrestricted Mesoscale Analysis",
+      "representation": "numeric_grid",
+      "access": "provider_catalog",
+      "source_url": "https://www.nco.ncep.noaa.gov/pmb/products/rtma/",
+      "notes": "2.5-km CONUS plus Alaska, Hawaii, and Puerto Rico surface analyses; archived with RTMA at registry.opendata.aws/noaa-rtma/."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "HAFS",
+      "name": "Hurricane Analysis and Forecast System",
+      "representation": "ensemble_grids",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-nws-hafs/",
+      "notes": "Regional and moving-nest hurricane model output in the noaa-nws-hafs-pds bucket."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "station",
+      "operator": "NOAA NSSL and university partners",
+      "product_id": "LMA",
+      "name": "Lightning Mapping Array networks",
+      "representation": "observations",
+      "access": "request_based",
+      "source_url": "https://www.nssl.noaa.gov/projects/lma/",
+      "notes": "VHF time-of-arrival lightning source locations (for example OKLMA); arrange data access with the network operators."
+    },
+    {
+      "countries": [],
+      "kind": "alert",
+      "operator": "EUMETNET MeteoAlarm",
+      "product_id": "MeteoAlarm CAP feeds",
+      "name": "Official European warning feeds",
+      "representation": "cap_alerts",
+      "access": "https_api",
+      "source_url": "https://feeds.meteoalarm.org/",
+      "notes": "Per-country CAP 1.2 and legacy Atom warning feeds; a member hub API is documented at https://api.meteoalarm.org/."
+    },
+    {
+      "countries": [],
+      "kind": "hydrology",
+      "operator": "Copernicus Emergency Management Service / ECMWF",
+      "product_id": "GloFAS",
+      "name": "Global Flood Awareness System",
+      "representation": "numeric_grid",
+      "access": "https_api",
+      "source_url": "https://www.globalfloods.eu/",
+      "notes": "Global flood forecasting and river-discharge reanalysis; subset products through the CDS/API."
+    },
+    {
+      "countries": [
+        "US"
+      ],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "HRRR",
+      "name": "High-Resolution Rapid Refresh",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-hrrr-pds/",
+      "notes": "Hourly 3-km convection-allowing forecasts over the CONUS; archive in the noaa-hrrr-bdp-pds bucket."
+    },
+    {
+      "countries": [],
+      "kind": "reanalysis",
+      "operator": "NASA",
+      "product_id": "POWER",
+      "name": "NASA POWER agroclimatology time series",
+      "representation": "point_series",
+      "access": "https_api",
+      "source_url": "https://power.larc.nasa.gov/",
+      "notes": "MERRA-2 and satellite-derived point and regional series for solar radiation, meteorology, and agroclimatology."
+    },
+    {
+      "countries": [
+        "CO"
+      ],
+      "kind": "radar",
+      "operator": "IDEAM",
+      "product_id": "s3-radaresideam",
+      "name": "Colombian weather radar network on AWS",
+      "representation": "native_volume",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/ideam-radares/",
+      "notes": "Raw IRIS volumes from the Barrancabermeja, Carimagua, Guaviare, and Cerro Munchique C-band radars, organized as l2_data/YYYY/MM/DD/{site}/ in the s3-radaresideam bucket."
+    },
+    {
+      "countries": [],
+      "kind": "forecast",
+      "operator": "NOAA NCEP",
+      "product_id": "GFS 0.25-degree grids",
+      "name": "Global Forecast System grids on AWS",
+      "representation": "numeric_grid",
+      "access": "object_archive",
+      "source_url": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+      "notes": "Global 0.25-degree forecast grids in the noaa-gfs-bdp-pds bucket; select by cycle and lead time."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Local instructions, configuration, and installed skill copies
+AGENTS.md
+AGENTS.override.md
+instruction-release.md
+/.agents/
+/.codex/
+.env
+.env.*
+
+# Generated files and local test inputs
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+/dist/

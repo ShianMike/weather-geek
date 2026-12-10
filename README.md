@@ -6,15 +6,25 @@ The collection includes 92 skills covering radar sites and products, weather sta
 
 ## Quick start
 
-With Node.js 22.20 or later, run this from the project where you use Codex. [Skills CLI](https://github.com/vercel-labs/skills) · [Manual installation](#manual-installation)
+Run this from your project with Node.js 22.20 or later. Replace the `--agent` value with the one for your client. [Skills CLI](https://github.com/vercel-labs/skills) · [All install targets](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) · [Manual installation](#manual-installation)
 
 ```bash
 npx skills add ShianMike/weather-geek@radar-satellite-comparison --agent codex --project --copy --yes
 ```
 
-Try the skill in Codex.
+| Client | `--agent` value | Project skills directory |
+| --- | --- | --- |
+| Codex | `codex` | `.agents/skills/` |
+| Claude Code | `claude-code` | `.claude/skills/` |
+| Google Antigravity | `antigravity` for the app or IDE, `antigravity-cli` for the CLI | `.agents/skills/` |
+| Cursor | `cursor` | `.agents/skills/` |
+| Gemini CLI | `gemini-cli` | `.agents/skills/` |
+| GitHub Copilot CLI | `github-copilot` | `.agents/skills/` |
+| OpenCode | `opencode` | `.agents/skills/` |
 
-> Use $radar-satellite-comparison to compare KTLX reflectivity and GOES-16 infrared imagery over central Oklahoma around 02:11 UTC on May 7, 2024. Check the scan times and estimate the parallax shift for a 12 km cloud top at 35.60° N, 97.10° W.
+Open the project in your client and ask for `radar-satellite-comparison` by name. To select it directly, type `$radar-satellite-comparison` in Codex or `/radar-satellite-comparison` in Claude Code and the Antigravity app or CLI. [Claude Code skills](https://code.claude.com/docs/en/skills) · [Antigravity skills](https://antigravity.google/docs/skills/)
+
+> Use the radar-satellite-comparison skill to compare KTLX reflectivity and GOES-16 infrared imagery over central Oklahoma around 02:11 UTC on May 7, 2024. Check the scan times and estimate the parallax shift for a 12 km cloud top at 35.60° N, 97.10° W.
 
 ## Oklahoma storm replay
 
@@ -129,7 +139,7 @@ Weather Geek's original documentation and code are available under the MIT Licen
 
 ### Manual installation
 
-Choose a workflow from the index and copy its entire folder, including `SKILL.md` and any bundled references. These commands install ERA5 for project-level discovery in Codex from a local copy of Weather Geek.
+Choose a workflow from the index and copy its entire folder, including `SKILL.md` and any bundled references, into your client's project skills directory listed above. These examples install ERA5 into `.agents/skills/` from a local copy of Weather Geek. For Claude Code, use `.claude/skills/` in the same commands.
 
 ```powershell
 New-Item -ItemType Directory -Force .agents/skills | Out-Null
@@ -143,4 +153,6 @@ cp -R skills/era5-reanalysis-data .agents/skills/
 cp LICENSE .agents/skills/era5-reanalysis-data/LICENSE
 ```
 
-For other tools that support Agent Skills, follow their installation instructions and keep the folder name intact. Install any related workflows you want to use. [Agent Skills overview](https://agentskills.io/home) · [Codex skill install paths](https://developers.openai.com/api/reference/cli#use-the-cli-from-a-coding-agent)
+For Claude in the browser, enable code execution and upload a ZIP of the individual skill folder. Keep its `SKILL.md`, bundled references, and a copy of the MIT license inside that folder. [Claude skill upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+For other tools that support Agent Skills, follow their installation instructions and keep the folder name intact. Install any related workflows you want to use. [Agent Skills overview](https://agentskills.io/home)
